@@ -1,0 +1,40 @@
+{
+ "format": "accent-layer-1",
+ "about": "picture = base (images/, images_dark/) + accent colour \u00d7 layer (accent/<mode>/, grey 0\u2026255 = 0\u20261); watch: centre x, y and radius R in px of each picture size (hands and hour stars measured in R)",
+ "name": "Shockwave",
+ "watch": {
+  "stars_default": true,
+  "at": {
+   "5120x2880": [
+    3392.0,
+    1376.6,
+    800.0
+   ],
+   "3840x2160": [
+    2544.0,
+    1032.4,
+    600.0
+   ],
+   "2560x1600": [
+    1696.0,
+    764.8,
+    444.4
+   ],
+   "3440x1440": [
+    2279.0,
+    688.3,
+    400.0
+   ],
+   "5120x1440": [
+    3392.0,
+    688.3,
+    400.0
+   ],
+   "1440x2560": [
+    720.0,
+    1024.0,
+    400.0
+   ]
+  }
+ }
+}

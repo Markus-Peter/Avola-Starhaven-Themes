@@ -1,0 +1,13 @@
+{
+ "KPlugin": {
+  "Id": "supernova-pulsar",
+  "Name": "Supernova \u2013 Pulsar",
+  "Authors": [
+   {
+    "Name": "Markus"
+   }
+  ],
+  "License": "LicenseRef-TBD",
+  "Description": "Accent wallpaper made with KDE-Themery (base + accent layer)"
+ }
+}

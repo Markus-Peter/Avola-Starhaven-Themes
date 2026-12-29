@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Supernova – Pulse
+Comment=Minimal digital blips, short and dry. Made with KDE-Themery.
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

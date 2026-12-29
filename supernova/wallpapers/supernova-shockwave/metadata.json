@@ -1,0 +1,13 @@
+{
+ "KPlugin": {
+  "Id": "supernova-shockwave",
+  "Name": "Supernova \u2013 Shockwave",
+  "Authors": [
+   {
+    "Name": "Markus"
+   }
+  ],
+  "License": "LicenseRef-TBD",
+  "Description": "Accent wallpaper made with KDE-Themery (base + accent layer)"
+ }
+}
