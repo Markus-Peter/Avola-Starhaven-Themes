@@ -1,0 +1,111 @@
+{
+ "format": "accent-layer-1",
+ "about": "picture = base (images/, images_dark/) + accent colour \u00d7 layer (accent/<mode>/, grey 0\u2026255 = 0\u20261); watch: centre x, y and radius R in px of each picture size (hands and hour stars measured in R). Midgard: dark = the scene at night, light = the same place by day, so the watch sits per mode (at_by_mode).",
+ "name": "Firefly lake",
+ "watch": {
+  "stars_default": false,
+  "at": {
+   "3840x2160": [
+    2688.0,
+    432.0,
+    200.0
+   ],
+   "2560x1600": [
+    1792.0,
+    320.0,
+    148.1
+   ],
+   "3440x1440": [
+    2408.0,
+    288.0,
+    133.3
+   ],
+   "5120x1440": [
+    3584.0,
+    288.0,
+    133.3
+   ],
+   "1440x2560": [
+    1008.0,
+    512.0,
+    133.3
+   ]
+  },
+  "at_by_mode": {
+   "dark": {
+    "3840x2160": [
+     2688.0,
+     432.0,
+     200.0
+    ],
+    "2560x1600": [
+     1792.0,
+     320.0,
+     148.1
+    ],
+    "3440x1440": [
+     2408.0,
+     288.0,
+     133.3
+    ],
+    "5120x1440": [
+     3584.0,
+     288.0,
+     133.3
+    ],
+    "1440x2560": [
+     1008.0,
+     512.0,
+     133.3
+    ]
+   },
+   "light": {
+    "3840x2160": [
+     768.0,
+     432.0,
+     200.0
+    ],
+    "2560x1600": [
+     512.0,
+     320.0,
+     148.1
+    ],
+    "3440x1440": [
+     688.0,
+     288.0,
+     133.3
+    ],
+    "5120x1440": [
+     1024.0,
+     288.0,
+     133.3
+    ],
+    "1440x2560": [
+     288.0,
+     512.0,
+     133.3
+    ]
+   }
+  }
+ },
+ "motion": {
+  "format": "motion-1",
+  "about": "motion-1 \u2013 a living wallpaper (Midgard, Markus 20 Dec 2026). Units: px are pixels of a 1920-wide picture \u2013 multiply by screen width / 1920. motion/<mode>/<WxH>.png is RGBA at a quarter of the picture size: R = flow amount 0\u20261, G = flow direction 0\u2026255 = 0\u2026360\u00b0 (0 = right, 90\u00b0 = down), B = pulse amount 0\u20261, A = pulse phase 0\u20261. Sliders: sp = 0.2 + 1.6 \u00d7 speed, st = 0.3 + 1.4 \u00d7 strength (both 1.0 at the default 0.5). Flow: n = value noise (smoothstep, lattice cell = flow.scale_px) at (p \u2212 t\u00b7sp\u00b7flow.speed_px\u00b7dir); d = R \u00b7 flow.amp_px \u00b7 st \u00b7 (2n \u2212 1); sample the composed picture (base + accent \u00d7 layer) at p + d\u00b7(1.5\u00b7cos a \u2212 0.4\u00b7sin a, 1.5\u00b7sin a + 0.6\u00b7cos a). Pulse: colour \u00d7 (1 + B \u00b7 pulse.depth \u00b7 st \u00b7 sin(2\u03c0(t \u00b7 sp \u00b7 pulse.rate_hz + A))). Particles are drawn live on top, see claude/midgard-2026-12-4-shell-handover.md.",
+  "files": "motion/<mode>/<WxH>.png",
+  "flow": {
+   "amp_px": 7.0,
+   "scale_px": 352,
+   "speed_px": 10.0
+  },
+  "pulse": {
+   "rate_hz": 0.36,
+   "depth": 0.45
+  },
+  "speed_default": 0.5,
+  "strength_default": 0.5,
+  "particles": {
+   "dark": [],
+   "light": []
+  }
+ }
+}

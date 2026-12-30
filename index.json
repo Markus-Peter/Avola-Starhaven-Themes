@@ -1,0 +1,23 @@
+{
+ "format": "starhaven-themes-1",
+ "themes": [
+  {
+   "id": "avola",
+   "name": "Avola",
+   "version": "2026.12.1",
+   "description": "The original: calm arches, folded paper, ripples and a thread, with one line in your accent colour."
+  },
+  {
+   "id": "midgard",
+   "name": "Midgard",
+   "version": "2026.12.4",
+   "description": "Earth colours – moss, sand, clay, bark, fjord, heather, lichen, stone. Soft controls, rounded folders, hills under a low moon."
+  },
+  {
+   "id": "supernova",
+   "name": "Supernova",
+   "version": "2026.12.5",
+   "description": "Minimal lines, soft glow, 8 backgrounds × 14 accents – an exploding star in a faint nebula."
+  }
+ ]
+}
