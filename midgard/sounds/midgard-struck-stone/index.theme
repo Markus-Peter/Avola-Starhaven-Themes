@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Midgard – Struck stone
+Comment=Tuned stones struck with a mallet. Made with KDE-Themery.
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

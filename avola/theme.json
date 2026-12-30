@@ -1,0 +1,258 @@
+{
+ "id": "avola",
+ "name": "Avola",
+ "version": "2026.12.1",
+ "description": "The original: calm arches, folded paper, ripples and a thread, with one line in your accent colour.",
+ "style": {
+  "wallpapers": {
+   "format": "accent-layer-1",
+   "kinds": [
+    "arches",
+    "folded",
+    "ripples",
+    "thread"
+   ],
+   "watch": false
+  }
+ },
+ "colours": {
+  "format": "colour-lists-1",
+  "default": {
+   "surface": "avola",
+   "accent": "gold"
+  },
+  "status": {
+   "dark": {
+    "w": "#F29E4C",
+    "e": "#E5484D"
+   },
+   "light": {
+    "w": "#A65C00",
+    "e": "#B42A33"
+   }
+  },
+  "surfaces": [
+   {
+    "id": "avola",
+    "name": "Avola",
+    "accent": "gold",
+    "dark": {
+     "s": "#14161B",
+     "t": "#E9E9EC",
+     "l": "#2A2C33",
+     "card": "#1C1E24"
+    },
+    "light": {
+     "s": "#F4F4F6",
+     "t": "#17181B",
+     "l": "#E6E6EA",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "gold",
+    "name": "Gold",
+    "accent": "gold",
+    "dark": {
+     "s": "#17150F",
+     "t": "#F5EFDC",
+     "l": "#343024",
+     "card": "#24211A"
+    },
+    "light": {
+     "s": "#FBF8EE",
+     "t": "#1A1710",
+     "l": "#F3EBCF",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "silver",
+    "name": "Silver",
+    "accent": "silver",
+    "dark": {
+     "s": "#15171B",
+     "t": "#EEF1F5",
+     "l": "#30343C",
+     "card": "#21242A"
+    },
+    "light": {
+     "s": "#F4F6F8",
+     "t": "#16181C",
+     "l": "#E3E7EC",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "copper",
+    "name": "Copper",
+    "accent": "copper",
+    "dark": {
+     "s": "#1C1814",
+     "t": "#F4ECE0",
+     "l": "#3C3228",
+     "card": "#2B241D"
+    },
+    "light": {
+     "s": "#FEF8EE",
+     "t": "#1C1814",
+     "l": "#FDEED3",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "ember",
+    "name": "Ember",
+    "accent": "ember",
+    "dark": {
+     "s": "#1C1614",
+     "t": "#F5EBE6",
+     "l": "#3D322D",
+     "card": "#2B2320"
+    },
+    "light": {
+     "s": "#FFF5EF",
+     "t": "#1C1614",
+     "l": "#FEE6D5",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "bloodmoon",
+    "name": "Blood Moon",
+    "accent": "bloodmoon",
+    "dark": {
+     "s": "#1A1420",
+     "t": "#F1E8F2",
+     "l": "#3A2D42",
+     "card": "#2A2030"
+    },
+    "light": {
+     "s": "#FDEFF2",
+     "t": "#1A1420",
+     "l": "#FAD6DE",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "aurora",
+    "name": "Aurora",
+    "accent": "aurora",
+    "dark": {
+     "s": "#11182A",
+     "t": "#E6ECF7",
+     "l": "#2D3550",
+     "card": "#1F2638"
+    },
+    "light": {
+     "s": "#F0FCFB",
+     "t": "#11182A",
+     "l": "#D9F7F3",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "glacier",
+    "name": "Glacier",
+    "accent": "glacier",
+    "dark": {
+     "s": "#0F172A",
+     "t": "#E2E8F0",
+     "l": "#2C3A52",
+     "card": "#1E293B"
+    },
+    "light": {
+     "s": "#F1FAFF",
+     "t": "#0F172A",
+     "l": "#DBF3FE",
+     "card": "#FFFFFF"
+    }
+   },
+   {
+    "id": "moss",
+    "name": "Moss",
+    "accent": "moss",
+    "dark": {
+     "s": "#121A18",
+     "t": "#E4F1EC",
+     "l": "#2C3B36",
+     "card": "#1F2B27"
+    },
+    "light": {
+     "s": "#F0FBF4",
+     "t": "#121A18",
+     "l": "#D7F5E2",
+     "card": "#FFFFFF"
+    }
+   }
+  ],
+  "accents": [
+   {
+    "id": "gold",
+    "name": "Avola gold",
+    "dark": "#E6C15A",
+    "light": "#B08A1E"
+   },
+   {
+    "id": "silver",
+    "name": "Silver",
+    "dark": "#C3CBD6",
+    "light": "#556070"
+   },
+   {
+    "id": "copper",
+    "name": "Copper",
+    "dark": "#F59E0B",
+    "light": "#B45309"
+   },
+   {
+    "id": "ember",
+    "name": "Ember",
+    "dark": "#F97316",
+    "light": "#DC2626"
+   },
+   {
+    "id": "bloodmoon",
+    "name": "Blood Moon",
+    "dark": "#E11D48",
+    "light": "#7C3AED"
+   },
+   {
+    "id": "aurora",
+    "name": "Aurora",
+    "dark": "#2DD4BF",
+    "light": "#A855F7"
+   },
+   {
+    "id": "glacier",
+    "name": "Glacier",
+    "dark": "#38BDF8",
+    "light": "#2563EB"
+   },
+   {
+    "id": "moss",
+    "name": "Moss",
+    "dark": "#22C55E",
+    "light": "#0F766E"
+   },
+   {
+    "id": "royal",
+    "name": "Royal blue",
+    "dark": "#2556C9",
+    "light": "#2556C9"
+   },
+   {
+    "id": "emerald",
+    "name": "Emerald",
+    "dark": "#1F9D6B",
+    "light": "#1F9D6B"
+   },
+   {
+    "id": "crimson",
+    "name": "Crimson",
+    "dark": "#C8323C",
+    "light": "#C8323C"
+   }
+  ]
+ }
+}
