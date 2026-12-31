@@ -5,13 +5,19 @@
    "id": "avola",
    "name": "Avola",
    "version": "2026.12.1",
-   "description": "The original: calm arches, folded paper, ripples and a thread, with one line in your accent colour."
+   "description": "The original: calm arches, folded paper, ripples and a thread, with one line in your accent colour.",
+   "package": "https://github.com/Markus-Peter/Avola-Starhaven-Themes/releases/download/avola-2026.12.1/avola-2026.12.1.tar.gz",
+   "bytes": 10356892,
+   "sha256": "813646633e4e33f51ea519de07bffbf58daecf6b9f7c817a40076952ef1d4608"
   },
   {
    "id": "midgard",
    "name": "Midgard",
    "version": "2026.12.4",
-   "description": "Earth colours – moss, sand, clay, bark, fjord, heather, lichen, stone. Soft controls, rounded folders, hills under a low moon."
+   "description": "Earth colours – moss, sand, clay, bark, fjord, heather, lichen, stone. Soft controls, rounded folders, hills under a low moon.",
+   "package": "https://github.com/Markus-Peter/Avola-Starhaven-Themes/releases/download/midgard-2026.12.4/midgard-2026.12.4.tar.gz",
+   "bytes": 46142782,
+   "sha256": "6796d53c92ac3fbbd2d9bad5445f58ed8fc20abd3123426019d550aa5bfe1248"
   },
   {
    "id": "supernova",
